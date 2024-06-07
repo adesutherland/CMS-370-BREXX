@@ -301,7 +301,7 @@ RxExecuteCmd(PLstr cmd, PLstr env) {
         }
     }
     if (((context->rexxrxReturnCode) < 0) &&
-         ((context->rexx_proc)[(context->rexx_rx_proc)].condition & SC_ERROR))
+         ((context->rexx_proc)[(context->rexx_rx_proc)].condition & SC_FAILURE))
             RxSignalCondition(SC_FAILURE);
     if (((context->rexxrxReturnCode) != 0) &&
          ((context->rexx_proc)[(context->rexx_rx_proc)].condition & SC_ERROR))
